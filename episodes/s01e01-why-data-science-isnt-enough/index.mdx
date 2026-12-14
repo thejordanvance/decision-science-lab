@@ -1,0 +1,254 @@
+---
+episode: s01e01
+title: "Decision Science: Why Data Science Isn't Enough"
+module: "Decision Analysis"
+sources:
+  - "Camm, Fry & Shafer, Data Science and Decision Science Skills: Are They Different and Does It Matter?, Harvard Data Science Review (2025)"
+status: published
+---
+
+> The number one reason data science projects fail is because businesspeople and data scientists, individually and collectively, don't understand the real business problem at hand.
+>
+> — Gray & Shellshear (2024, p. 55), quoted in Camm, Fry & Shafer, ["Data Science and Decision Science Skills: Are They Different and Does It Matter?"](https://hdsr.mitpress.mit.edu/pub/9ir6e1j6/release/1), *Harvard Data Science Review*, 2025
+
+<Section glyph="restroom">
+
+## I’m Too Sexy for my... Job?
+
+</Section>
+
+Is the role of data scientist still the [Sexiest Job of the 21st Century](https://hbr.org/2012/10/data-scientist-the-sexiest-job-of-the-21st-century)?
+
+Nah…
+
+Data scientists add tons of value across all types of use cases. They have plenty of general skills that make them useful in many situations, and they’ve also got specific skills that make them absolutely irreplaceable in certain projects, but all the hype on AI, FDEs, and social media personalities, data science has definitely lost the crown for sexiest job.
+
+Relegated.
+
+Yes, relegated, but not devalued; At least not completely.
+
+That relegation can of course be attributed to the rise of roles like FDE and technologies like generative AI.  Relegation can also be attributed to the fact that the dream of one unicorn employee holding up all of the work for ML in production is long gone, at least for any company that is past the true start-up phase.  Specialists are now required in engineering, software development, ML Ops more broadly, and even general analytics, but more on that later…
+
+I know, I know; The title of this article makes it seem like this could be a slam piece on data scientists or the data science profession as a whole. To be fair, there’s a lot to slam on… I’ve got some ground to stand on here. I’ve been a data scientist for the past 6 years and am managing teams and projects that are both modernizing data infrastructure while also bringing machine learning models to production at the same time.
+
+But who doesn’t love a good slam piece? I remember telling one of my childhood best friends that I was transitioning into data science and going to go back for my MS.  He went to school for civil engineering, and I’ll never forget him explicitly stating, “That has to be one of the most redundant titles ever. Isn’t all science data science?”
+
+I still chuckle when I think about this convo, because he’s not wrong. There are a lot of assumptions around the skills and the type of work that data scientists do, and the general idea that all science is data science isn’t the most off-base assumption for an outsider.  Data scientist definitely have specific skills that set them apart and allow them to be successful in their role, though, as well discuss further, modern data projects could be more successful and less prone to failing if data scientists rounded out a few of their skills from the field of decision science.
+
+But we can’t really just jump straight into explaining why data science isn’t enough and why we need decision science without first setting the ground for what data scientists are good at.
+
+<Section glyph="logistic">
+
+## What Data Scientists Are Good At
+
+</Section>
+
+Let’s first talk about what data scientists are good at. They are good at:
+
+- predictive modeling and machine learning
+- experimentation and statistical rigor
+- traditional EDA
+- making sense of messy big data
+- working with end users to take relatively ambiguous requirements and turn them into objective measures and testable hypotheses
+
+Want to build models around traditional unit economics, such as predicting customer segment growth, understanding seasonality within your sales motion, or knowing which customers are most likely to leave?
+This is where data scientists really shine.
+
+Need to wrangle a bunch of unstructured data sources into something that’s able to be understood by the business unit, or translate it into a feature for a model? Yup, data scientists can do that.
+
+Need 4 features for an analysis that come from 4 different schemas? Oh, and they potentially don’t join on any of the existing primary keys? Maybe a data scientist can help there, maybe not.
+
+Need to design and measure results from an A/B test? They’ve got you covered.
+
+Need AI workflows or machine learning in production? Maybe the data scientist is the right job, though it really depends on the data scientist on hand… some data scientists can do this, some can’t. For these it might be better to have a specific role like an AI engineer or machine learning engineer.
+
+These are some of the typical activities data scientists engage in and are sought for today. But what about skills, specifically?
+
+There was a great paper published in the Harvard Data Science Review in 2025 called [“Data Science and Decision Science Skills: Are They Different and Does It Matter?”](https://hdsr.mitpress.mit.edu/pub/9ir6e1j6/release/1) The authors of this paper inspected the general and specific skills of both data scientists and decision scientists by reviewing over 1,400,000 data science job postings, nearly 50,000 decision science job postings, 68 degree programs for data science, and 37 degree programs for decision science and operations research.  This research was conducted in an effort to understand how the roles of a data scientist and decision scientist were the same and where they differed.
+
+<div class="fine">
+
+It’s pretty serendipitous to be pondering the question of why data science isn’t enough, doing independent research, and coming across an article written by the dean of my MS program published in the Harvard Data Science Review on exactly this topic.
+
+</div>
+
+From this research, we know that data science job postings showed a higher frequency of coding, machine learning, software engineering, data analysis, data visualization, and agile methodology (smh), as well as big data and data modeling, and that data science bachelor’s and master’s programs tended to focus more on technical skills than the decision science-focused programs.
+
+<div class="fig-pair">
+<Figure n={1} src="/figures/s01e01/hdsr-1.png" alt="Bar chart, More Frequent Specialized Skills in Data Science: share of job postings, decision science vs. data science. Machine learning 9% vs. 31%; data analysis 23% vs. 30%; big data 8% vs. 15%; agile methodology 8% vs. 15%; data visualization 7% vs. 12%; software engineering 5% vs. 11%; data modeling 5% vs. 10%.">Specialized skills more frequent in data science postings. From Camm, Fry & Shafer (2025), *Harvard Data Science Review*. CC BY 4.0.</Figure>
+<Figure n={2} src="/figures/s01e01/hdsr-2.png" alt="Bar chart, Some Software Skills Mentioned More Frequently in Data Science: share of job postings, decision science vs. data science. Python 18% vs. 37%; R 17% vs. 22%; Java 6% vs. 14%; Amazon Web Services 3% vs. 13%; Apache Spark 3% vs. 11%; Apache Hadoop 5% vs. 11%; Microsoft Azure 2% vs. 8%.">Software skills more frequent in data science postings. From Camm, Fry & Shafer (2025), *Harvard Data Science Review*. CC BY 4.0.</Figure>
+</div>
+
+Of course you’re going to need a great understanding of SQL and Python in order to build out the scripts and notebooks to be able to accomplish the use cases from above, but it’s worth noting that when it comes to the skills of programming, not all data scientists are created equal… though AI is really trying to flatten the curve there.
+
+The modern data scientist has cultivated these skills either by school or by trade, they must continue to develop them as they are introduced to new use cases, and these skills and the need to keep growing still carry a lot of weight in the job market.  Let’s not get it twisted; data scientists do still have quite a few blind spots, some of which are in spaces where the layperson may think they can trust the data scientist the most.
+
+<Section glyph="blindspot">
+
+## Blind Spots in Data Science
+
+</Section>
+
+Let’s talk about some of these blind spots that data scientists might have. Those blind spots could include:
+
+- They are apt to overengineer simple problems (guilty as charged!)
+- They may put too much faith into the cleanliness and usability of their data.
+- They may often view their model outputs as the finish line instead of working with stakeholders to turn those predictions into usable products for target users to leverage. (Caveat: Sometimes that’s an organizational issue more than a data science issue, but data scientists can certainly aim for “model in production” as the finish line instead of “generate business value” as the finish line.)
+
+### Framing Choices, Modeling Trade-offs, and Optimization
+
+While data scientists might be skilled at machine learning and traditional prediction methods, there’s a whole set of tools for causal inference and counterfactual reasoning that they might not be skilled in.  Decision science really focuses on framing choices and modeling business trade-offs under uncertainty, bringing skills such as:
+
+- difference-in-differences
+- uplift modeling
+- measuring the true incremental impact of an intervention
+
+Data scientists might have some experience in linear programming and optimization exercises, but a skilled operations researcher will have a whole tool belt dedicated to optimization and simulations to solve all sorts of operations problems, such as pricing, staffing, etc.
+
+### P&L Contribution
+
+A lot of data scientists aren’t tracking attribution all the way through to P&L, and for many, discussing details such as LTV and CAC aren’t metrics that they’ve spent a lot of time working on. Being able to translate those details for the business and to FP&A partners becomes a mind-numbing exercise when the systems weren’t built to support that level of tracking, and the data scientist may not be able to imagine such a system if they’ve not worked in one.  I’ve had homies get bent out of shape iterating for another 0.03% in their R² but have no clue how their model in production is impacting the business.
+
+> …commonly employed metrics are of limited value due to being disconnected from business stakeholders…
+>
+> — Camm, Fry & Shafer (2025), summarizing Malone (2020)
+
+### AI Infra, Engineering, and Monitoring
+
+These are also definitely not decision science skills, but a lot of data scientists aren’t particularly skilled in ontology and semantic layer constructs, developing and maintaining feature stores, KPI registries, metadata tags, data lineage, formal governance practices, or even keeping up with a central model registry.
+
+To be fair, I could think of four or five distinct roles that would need to exist to cover all of these specific details, but again, a lot of organizations assume that their data scientists can handle these types of things because, frankly, many organizations don’t even know that these things need to exist in order for some of their models and predictions to be leveraged.
+
+### Speaking of not being able to leverage…
+
+One of the biggest mistakes I’ve seen an organization make was hiring a large team of data scientists with zero data governance or analytics infrastructure in place, and a very small data engineering working to satisfy all BI requests. What you ended up with was a bunch of data scientists sitting on their hands because they didn’t have any data that they could work with.
+
+How’s that for leverage and highest and best use of your resources?
+
+### Systems Thinking, Organizational Design and Influence
+
+Many data scientists aren’t able to, whether it be their own situational awareness or by their vantage point,  zoom out and ask, “Is this problem even worth working on?”
+
+This is a place where skills in decision science really shine.  Some of the core components of decision analysis stress test to make sure companies are focusing on the right things.  After that determination, the hard work of aligning the psychological and organizational components of change management is prioritized to bring the project over the finish line.
+
+This type of work absolutely requires having honest conversations about whether we should even be working on a given problem or not, and data scientists often aren’t in a position to make this decision. Hell, they might not even be aware of all of the circumstances within the business that would have to be factored in in order to make this type of decision in the first place.
+
+As an example, let’s say you’ve got a business unit that has a serious constraint. The revenue per customer in this unit is 10x that of another business unit. If that’s the case, then it doesn’t matter how big of a constraint the lower revenue per customer business unit has, because solving the primary constraint in the more profitable business will take you much further. (see figure 3) If the data scientist sits within that lower value unit, they’ll never see the highest value they could offer the company since it sits somewhere else completely.
+
+I’ve drawn an image that details this main idea (my interpretation), highlighting the Theory of Constraints by Eliyahu M. Goldratt. The image depicts the idea that, in the original pipeline, we could triple the size of the secondary constraint and it wouldn’t matter because the primary constraint is upstream. You have to fix the primary constraint in order to benefit from increasing the secondary constraint at all.
+
+Back to our example; if you’re going to get a 10-to-1 return in one business unit compared to another, then it doesn’t make a whole lot of sense to do the work in optimizing that lower-value unit.
+
+<Figure n={3} src="/figures/s01e01/theory-of-constraints.jpg" alt="Hand-drawn Theory of Constraints. Original pipeline: resources flow through a pipe with a narrow primary constraint, then a smaller secondary constraint. Pipeline with constraint removed: the first narrowing is widened, so the second becomes the primary constraint.">Theory of Constraints.</Figure>
+
+### Org Design, Continued…
+
+You’ll often see data science as a horizontal structure, or sometimes in analytics hub and spoke model (I spent 6 months implementing hub and spoke with McKinsey & Co at a Fortune 500 company). Embedded data science in each business unit can have tremendous benefits…
+
+I realize that I am speaking out of both sides of my mouth, stating that business units should have embedded data scientists while also highlighting the pitfalls of being siloed and not being able to ask bigger, broader questions.  What we have to realize is that a data scientist that is empowered with a few skills from the decision science toolkit can start to analyze what is the biggest problem they could be working on.
+
+If you’ve got skilled management, sure, this can be top down “We figured it out. Now go fix this.”, but just like how it is true that not every data scientist is equipped with these skills, neither are all management teams.  If you’re the data scientist with little awareness of anything beyond your terminal, adding some of these decision science skills could take a struggling business unit into one that can really prosper.  Maybe it’s still not the highest and best use of your skills, but it may be a proving ground for you to take something neglected and bring it into modernity.
+
+Is it then the right decision to have that embedded data scientist? Well that’s where proper decision analysis would come into play…
+
+<Section glyph="lifecycle">
+
+## Why Projects Need Both Data Science and Decision Science
+
+</Section>
+
+> Ultimately, the success of data-driven projects depends on recognizing that neither decision science nor data science skills alone are sufficient to complete the full lifecycle of such projects.
+>
+> — Camm, Fry & Shafer (2025)
+
+Okay, let’s talk a little bit about CRISP-DM…
+
+CRISP-DM is the cross-industry standard process for data mining for a data-driven project, as illustrated by Schröer et al. in 2021. I’ve labeled the steps according to whether they’re more decision science or more data science, as identified by the research paper.
+
+Can you identify where in your own skill set you are skilled within the steps of the CRISP-DM framework and where you have gaps?
+
+<Figure n={4} src="/figures/s01e01/crisp-dm.jpg" alt="Hand-drawn CRISP-DM framework and skills. Six circles: Business Understanding (decision science; business acumen, problem framing), Data Understanding (data science; data management, data analysis, descriptive analysis), Data Preparation (data science; coding, ETL), Modelling (mostly data science, part decision science; machine learning, predictive analytics, mathematical/decision modelling, statistics), Evaluation (decision science; problem solving, decision making), Deployment (decision science; project management, planning). Green marks decision science, blue marks data science.">CRISP-DM: framework and skills. Green = decision science, blue = data science.</Figure>
+
+If you’re not exactly sure why a circle may be more decision science-oriented versus data science-oriented, that’s a sign to inspect the skills required for that step. Understanding those skills and how they align to decision science or data science can give you a chance to check your understanding of the skill, and then potentially learn and round out that skill set.
+
+I have to admire the work the authors put in to align and assign those skills to each persona. Applying those skills to a practical framing for data projects such as CRISP-DM gives us something very useful to contemplate. This application of the skills to CRISP-DM gives us the chance to stop and ask “Hey, what do I understand about this portion of a data project, what skills are useful in that step, and where I may be deficient and have a chance to improve?”
+
+I did take some liberties with this drawing, such as applying the blue and green legend and color coding, as well as choosing to split the Modelling step to look more like 66% data science and 33% decision science.
+
+That leads me to call out some personal disagreements with how these skills and personas are applied to the CRISP-DM model…
+
+I understand (and appreciate) that the application of the 2 personas to the associated steps was very intentional, and that applying those personas to each step was done by taking the skill findings from the research and aligning that skill to the step in a data project associated with that skill (decision science to steps 1, 4, 5, and 6, and application of data science to steps 2, 3, and 4).
+
+FIRST: I’d argue there could be a bit of decision science in all of these steps, and I’d certainly argue that data science definitely plays a role in each of these steps.
+
+SECOND: I would argue that the data scientist has a huge role in evaluation. I’ve never had a proper decision scientist at any of the places I’ve worked, so maybe I’ve just not experienced the splendor that a decision scientist can bring to an eval/test suite.
+
+THIRD: for deployment, I’ve seen everything from deployment being completely owned by the data scientist, to being completely outsourced to ML Ops/data engineering folks, and everything in between, including, maybe not having a real deployment at all.
+
+- NOTE: the publication does call out specialized skills that can be needed within the deployment process, such as data engineering and software development. They call out specifically for the deployment piece software engineering might be necessary to deliver the results to the intended audience, certainly if it’s customer-facing detail.
+- Regardless, I contend that deployment for sure needs both disciplines, as well as potentially others, depending on the size and scope of the organization.
+- SIDE NOTE: I’m not sure that a manual run of some pipeline in Alteryx counts as deployment, but there are data scientists around the globe keeping both sales motions and critical operations teams working because some noble hero hits “Run” on some Alteryx-or-equivalent drag drop tool every Monday mornin’…
+    - Bless ‘em…
+
+### Which ones are you missing?
+
+This is definitely a healthy exercise to go through and say, “Hey, where do I disagree with this labeling, and what does that mean about my skill set and where I might have some room to learn something new?”
+
+It is absolutely within reason to acknowledge and accept that having all of these skills can either be:
+
+1. impossible, or
+2. a legitimate organizational risk (key man risk).
+
+Unicorns rarely, if ever, exist, so it is a great idea to build a team that can cover all the bases. Can’t afford that broad of a team? Having a manager with awareness of these steps and the skills within those steps can go a long ways… Remember, the first step to overcoming a problem (skill gap) is admitting you have a problem (skill gap).
+
+So what can a data scientist learn from decision science?
+
+<Section glyph="tree">
+
+## Decision Science Skills that Data Scientists Can Benefit From
+
+</Section>
+
+It was called out in the paper that with academic programs, decision science programs allocated 27% of total credit hours to decision modelling skills, vs. 2% in data science programs. This of course highlights that:
+
+1. Data science programs focus on other, perhaps more technical skills.
+2. There is an opportunity for the data scientist to augment their skills with tools that will benefit them in cross-functional work as well as in the boardroom.
+
+So what are the skills you can learn easily vs which ones would take a bit more effort to pick up?
+
+### Learn Easily
+
+Some of these skills include:
+
+- Decision Trees
+- Expected Value
+- Risk Adjustment
+- Ability to Identify Alternatives
+- Value of Information
+
+### Takes More Time and Focused Effort
+
+- Deeper dive into causal inference
+- Maybe revisit and totally absorb hypothesis and A/B testing
+- Optimization techniques
+- Simulation techniques
+- Marketplace analytics if working in a two-sided marketplace:
+    - difference in differences
+    - Auction design
+    - Forecasting if not in your current practice
+
+It may very well be that you as a data scientist in your current role do indeed work directly with any of these tools mentioned, but on the whole, applied science and decision science can offer a lot to the modern data scientist, given that so many data scientists today may have come into the role through non-traditional backgrounds.
+
+<Section glyph="velocity">
+
+## Move Fast, and in the Right Direction, Please
+
+</Section>
+
+You can have the best models in the world and really work to push the ball forward, but are you pushing it in the right direction? I’ll be exploring that in my next article, [High Agency vs Sound Decision-Making; Why We May Have Lost the Plot…](/roadmap/)
+
+<div class="fine">
+
+P.S. I definitely don’t have all the answers, which is why I’m writing these articles; to help me learn more.  You can read more about the journey I’m on in this article: [Comprehension Maxxing: A Personal Manifesto for Learning Decision Science](/digest/comprehension-maxxing/)
+
+</div>
